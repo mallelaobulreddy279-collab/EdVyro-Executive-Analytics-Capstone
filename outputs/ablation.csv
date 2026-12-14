@@ -1,0 +1,8 @@
+version,auc,distinct_scores,top7_churners
+Full score,1.0,7,7
+Without contract,1.0,7,7
+Without tenure,1.0,5,7
+Without tickets,1.0,5,7
+Contract only (baseline),1.0,3,7
+Tenure only,0.964,4,6
+Tickets only,1.0,4,7

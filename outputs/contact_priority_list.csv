@@ -1,0 +1,16 @@
+contact_priority,customer_id,segment,risk_score,risk_band,top_driver,pts_contract,pts_tenure,pts_tickets,contract_type,tenure_months,support_tickets,monthly_charges,priority_index,churn
+1,CUST-1003,New & High-Friction,100,High,contract,40,30,30,Month-to-Month,6,5,49.99,49.99,Yes
+2,CUST-1007,New & High-Friction,100,High,contract,40,30,30,Month-to-Month,3,6,49.99,49.99,Yes
+3,CUST-1014,New & High-Friction,100,High,contract,40,30,30,Month-to-Month,2,5,49.99,49.99,Yes
+4,CUST-1010,New & High-Friction,90,High,contract,40,30,20,Month-to-Month,4,4,49.99,44.99,Yes
+5,CUST-1005,Established Month-to-Month,80,High,contract,40,20,20,Month-to-Month,8,4,79.99,63.99,Yes
+6,CUST-1001,Established Month-to-Month,80,High,contract,40,20,20,Month-to-Month,12,3,49.99,39.99,Yes
+7,CUST-1012,Established Month-to-Month,70,High,contract,40,10,20,Month-to-Month,14,3,79.99,55.99,Yes
+8,CUST-1002,Committed Long-Term,30,Low,contract,10,10,10,One Year,24,1,79.99,24.0,No
+9,CUST-1009,Committed Mid-Term,30,Low,contract,10,10,10,One Year,15,2,79.99,24.0,No
+10,CUST-1006,Committed Mid-Term,30,Low,contract,10,10,10,One Year,18,2,49.99,15.0,No
+11,CUST-1013,Committed Mid-Term,30,Low,contract,10,10,10,One Year,22,1,49.99,15.0,No
+12,CUST-1008,Committed Long-Term,10,Low,tickets,0,0,10,Two Year,48,1,149.99,15.0,No
+13,CUST-1015,Committed Long-Term,10,Low,tickets,0,0,10,Two Year,40,1,149.99,15.0,No
+14,CUST-1004,Committed Long-Term,0,Low,none,0,0,0,Two Year,36,0,149.99,0.0,No
+15,CUST-1011,Committed Long-Term,0,Low,none,0,0,0,Two Year,30,0,149.99,0.0,No

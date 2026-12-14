@@ -1,0 +1,32 @@
+case,contract,tenure,tickets,expected,actual,result
+"brand-new month-to-month, no tickets",Month-to-Month,0,0,70 High,70 High,PASS
+"month-to-month, 6 months, 4 tickets",Month-to-Month,6,4,90 High,90 High,PASS
+tenure boundary: 6 months,Month-to-Month,6,0,70 High,70 High,PASS
+tenure boundary: 7 months (exactly on High cut-off),Month-to-Month,7,0,60 High,60 High,PASS
+tenure boundary: 12 months,Month-to-Month,12,0,60 High,60 High,PASS
+tenure boundary: 13 months,Month-to-Month,13,0,50 Medium,50 Medium,PASS
+tenure boundary: 24 months,Month-to-Month,24,0,50 Medium,50 Medium,PASS
+tenure boundary: 25 months (month-to-month floor),Month-to-Month,25,0,40 Medium,40 Medium,PASS
+lowest possible score,Two Year,100,0,0 Low,0 Low,PASS
+"two-year, 1 month, no tickets",Two Year,1,0,30 Low,30 Low,PASS
+"stress case: two-year, brand new, 10 tickets",Two Year,0,10,60 High,60 High,PASS
+"one-year, 12 months, 2 tickets",One Year,12,2,40 Medium,40 Medium,PASS
+"one-year, 13 months, 2 tickets (crosses tenure boundary)",One Year,13,2,30 Low,30 Low,PASS
+ticket boundary: 2 tickets,One Year,30,2,20 Low,20 Low,PASS
+ticket boundary: 3 tickets,One Year,30,3,30 Low,30 Low,PASS
+ticket boundary: 5 tickets,One Year,30,5,40 Medium,40 Medium,PASS
+ticket points capped (50 tickets),One Year,30,50,40 Medium,40 Medium,PASS
+highest possible score,Month-to-Month,0,99,100 High,100 High,PASS
+"tolerates case, spaces, whole-number floats",month-to-month,6.0,4.0,90 High,90 High,PASS
+accepts 'Month to Month' and fractional tenure,Month to Month,6.5,3,80 High,80 High,PASS
+invalid input: unknown contract,Quarterly,5,1,ValueError,ValueError raised,PASS
+invalid input: negative tenure,One Year,-1,1,ValueError,ValueError raised,PASS
+invalid input: negative tickets,One Year,5,-1,ValueError,ValueError raised,PASS
+invalid input: fractional tickets,One Year,5,2.5,ValueError,ValueError raised,PASS
+invalid input: missing contract,None,5,1,ValueError,ValueError raised,PASS
+invalid input: missing tenure,One Year,None,1,ValueError,ValueError raised,PASS
+invalid input: NaN tenure,One Year,nan,1,ValueError,ValueError raised,PASS
+invalid input: infinite tenure,One Year,inf,1,ValueError,ValueError raised,PASS
+invalid input: tenure as text,One Year,5,1,ValueError,ValueError raised,PASS
+invalid input: boolean tenure,One Year,True,1,ValueError,ValueError raised,PASS
+invalid input: numeric contract,5,5,1,ValueError,ValueError raised,PASS

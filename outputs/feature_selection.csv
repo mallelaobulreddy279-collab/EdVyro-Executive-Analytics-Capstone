@@ -1,0 +1,8 @@
+feature,type,decision,reason
+contract_type,Account,Include — 40 pts,Largest spread; known before churn; the team can change it by offering a longer plan.
+tenure_months,Behaviour,Include — 30 pts,Churn concentrates in the first year; easy to read and act on.
+support_tickets,Behaviour,Include — 30 pts,Friction signal that is visible while the customer is still active.
+monthly_charges / subscription_type,Account,"Use for priority, not risk","Tells us how much revenue is at stake, not whether the customer will leave. Used to order the contact list and size the prize."
+payment_method,Account,Exclude,"Looks risky (UPI, debit card) only because those customers are all month-to-month — see the table above. Adding it would double-count contract type."
+total_charges,Account,Exclude,"Exactly monthly_charges × tenure_months, so it adds nothing new."
+"age, gender",Demographic,Exclude,No reliable pattern in 15 rows and not actionable; using personal traits to rank customers is hard to justify and unfair.

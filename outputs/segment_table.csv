@@ -1,0 +1,5 @@
+segment,customers,churned,avg_tenure_months,avg_tickets,avg_monthly_charge,mrr,avg_risk_score,churn_rate_pct,mrr_share_pct,mrr_lost,value_tier
+New & High-Friction,4,4,3.8,5.0,50.0,200.0,97.5,100.0,15.7,200.0,Standard
+Established Month-to-Month,3,3,11.3,3.3,70.0,210.0,76.7,100.0,16.5,210.0,Mid value
+Committed Mid-Term,3,0,18.3,1.7,60.0,180.0,30.0,0.0,14.2,0.0,Standard
+Committed Long-Term,5,0,35.6,0.6,136.0,680.0,10.0,0.0,53.5,0.0,High value

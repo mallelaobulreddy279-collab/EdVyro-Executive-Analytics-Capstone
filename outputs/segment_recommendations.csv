@@ -1,0 +1,5 @@
+segment,customers,churned,churn_rate_pct,avg_monthly_charge,mrr,mrr_share_pct,mrr_lost,value_tier,avg_risk_score,recommended_action,success_measure
+New & High-Friction,4,4,100.0,50.0,200.0,15.7,200.0,Standard,97.5,"Welcome-and-fix call within 30 days of signup, with a priority support queue for anyone who raises 4+ tickets in the first 6 months.",90-day retention; tickets per new customer
+Established Month-to-Month,3,3,100.0,70.0,210.0,16.5,210.0,Mid value,76.7,"Ask why first, then offer a One-Year plan before the next billing date (discount sized so annual revenue stays above the month-to-month level it replaces).",% moved to annual plans; churn in the 90 days after the offer
+Committed Mid-Term,3,0,0.0,60.0,180.0,14.2,0.0,Standard,30.0,Renewal check-in about 60 days before the contract ends; resolve open tickets before the renewal conversation.,Renewal rate
+Committed Long-Term,5,0,0.0,136.0,680.0,53.5,0.0,High value,10.0,"Protect, don't discount: a named-contact renewal review with a non-price perk (extended support or early feature access).",Renewal rate; upgrade rate

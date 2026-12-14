@@ -1,0 +1,11 @@
+{
+ "n": 15,
+ "churned": 7,
+ "mrr": 1269.85,
+ "mrr_lost": 409.93,
+ "high_n": 7,
+ "edge_cases": 31,
+ "edge_pass": 31,
+ "draws_auc1_pct": 100.0,
+ "lost_share_m2m_pct": 100.0
+}

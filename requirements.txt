@@ -1,0 +1,6 @@
+pandas
+numpy
+matplotlib
+openpyxl
+markdown
+playwright   # only needed to rebuild the memo PDF (scripts/build_site.py)

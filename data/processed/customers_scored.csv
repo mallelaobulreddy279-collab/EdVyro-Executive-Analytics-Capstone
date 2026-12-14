@@ -1,0 +1,16 @@
+customer_id,gender,age,tenure_months,subscription_type,monthly_charges,contract_type,support_tickets,payment_method,churn,churn_flag,segment,pts_contract,pts_tenure,pts_tickets,risk_score,risk_band,top_driver,priority_index,contact_priority
+CUST-1003,Female,29,6,Basic,49.99,Month-to-Month,5,UPI,Yes,1,New & High-Friction,40,30,30,100,High,contract,49.99,1
+CUST-1007,Female,23,3,Basic,49.99,Month-to-Month,6,Credit Card,Yes,1,New & High-Friction,40,30,30,100,High,contract,49.99,2
+CUST-1014,Male,26,2,Basic,49.99,Month-to-Month,5,UPI,Yes,1,New & High-Friction,40,30,30,100,High,contract,49.99,3
+CUST-1010,Male,27,4,Basic,49.99,Month-to-Month,4,UPI,Yes,1,New & High-Friction,40,30,20,90,High,contract,44.99,4
+CUST-1005,Female,41,8,Pro,79.99,Month-to-Month,4,Debit Card,Yes,1,Established Month-to-Month,40,20,20,80,High,contract,63.99,5
+CUST-1001,Female,34,12,Basic,49.99,Month-to-Month,3,Credit Card,Yes,1,Established Month-to-Month,40,20,20,80,High,contract,39.99,6
+CUST-1012,Male,33,14,Pro,79.99,Month-to-Month,3,Debit Card,Yes,1,Established Month-to-Month,40,10,20,70,High,contract,55.99,7
+CUST-1002,Male,45,24,Pro,79.99,One Year,1,Bank Transfer,No,0,Committed Long-Term,10,10,10,30,Low,contract,24.0,8
+CUST-1009,Female,38,15,Pro,79.99,One Year,2,Credit Card,No,0,Committed Mid-Term,10,10,10,30,Low,contract,24.0,9
+CUST-1006,Male,31,18,Basic,49.99,One Year,2,UPI,No,0,Committed Mid-Term,10,10,10,30,Low,contract,15.0,10
+CUST-1013,Female,55,22,Basic,49.99,One Year,1,Bank Transfer,No,0,Committed Mid-Term,10,10,10,30,Low,contract,15.0,11
+CUST-1008,Male,60,48,Enterprise,149.99,Two Year,1,Bank Transfer,No,0,Committed Long-Term,0,0,10,10,Low,tickets,15.0,12
+CUST-1015,Female,43,40,Enterprise,149.99,Two Year,1,Credit Card,No,0,Committed Long-Term,0,0,10,10,Low,tickets,15.0,13
+CUST-1004,Male,52,36,Enterprise,149.99,Two Year,0,Credit Card,No,0,Committed Long-Term,0,0,0,0,Low,none,0.0,14
+CUST-1011,Female,49,30,Enterprise,149.99,Two Year,0,Credit Card,No,0,Committed Long-Term,0,0,0,0,Low,none,0.0,15
